@@ -1,1 +1,0 @@
-[idea planning](https://docs.google.com/document/d/1gN7Mk6zLtqV4nsgtDV5I-8A0jgjh8CklM3-Z9zAv70Y/edit?tab=t.0)
